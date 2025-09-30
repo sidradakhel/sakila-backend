@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    // Build output & file layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Node-friendly CommonJS setup
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
+    // Let us use `import express from 'express'`
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // Types & strictness
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+
+    // Helpful, but not required for backend:
+    // "sourceMap": true
+  },
+  "include": ["src"]
+}
