@@ -4,7 +4,7 @@ import { pool } from '../db';
 export const router = Router();
 
 // Rent a film to a customer
-router.post('/rent', async (req, res) => {
+router.post('/', async (req, res) => {
   const film_id = Number(req.body?.film_id);
   const customer_id = Number(req.body?.customer_id);
 
